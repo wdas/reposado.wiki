@@ -35,16 +35,18 @@ NOTE: if you enter the paths by dragging folders into a Terminal window from the
 
 5) Run repo_sync to replicate update catalogs and (optionally) update packages to the UpdatesRootDir directory. The first time you do this it may take several hours to complete if you are replicating packages as well as catalogs.
 
-6) Test things so far by visiting a catalog URL in your browser. If http://su.myorg.com is the URL for the updates root directory you created earlier, then http://su.myorg.com/content/catalogs/others/index-leopard-snowleopard.merged-1.sucatalog 
-is the CatalogURL for the Snow Leopard updates catalog. You should see a plist version of the updates catalog displayed in your browser.
+6) Test things so far by visiting a catalog URL in your browser. If http://su.myorg.com is the URL for the updates root directory you created earlier, then http://su.myorg.com/content/catalogs/others/index-mountainlion-lion-snowleopard-leopard.merged-1.sucatalog 
+is the Catalog URL for the Snow Leopard updates catalog. You should see a plist version of the updates catalog displayed in your browser.
 
-7) Next test: run softwareupdate on a client, again pointing it to your Catalog URL:
+7) Next test: set softwareupdate to use your catalog, then run softwareupdate on a client:
 
-`softwareupdate -l --CatalogURL "http://su.myorg.com/content/catalogs/others/index-leopard-snowleopard.merged-1.sucatalog"`
+`softwareupdate --set-catalog "http://su.myorg.com/content/catalogs/others/index-mountainlion-lion-snowleopard-leopard.merged-1.sucatalog"`
+`softwareupdate -l`
 
 or
 
-`softwareupdate -l --CatalogURL "http://su.myorg.com/content/catalogs/others/index-lion-snowleopard-leopard.merged-1.sucatalog"`
+`softwareupdate --set-catalog "http://su.myorg.com/content/catalogs/others/index-lion-snowleopard-leopard.merged-1.sucatalog"`
+`softwareupdate -l`
 
 If there are no errors, you've successfully configured Reposado and successfully replicated Apple Software Updates.
 
