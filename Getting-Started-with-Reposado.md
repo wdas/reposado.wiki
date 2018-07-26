@@ -17,9 +17,9 @@ Make sure you have enough space for the replicated catalogs and updates. Make su
 
 3) Configure your web server to serve the contents of the updates root directory you created ("/Volumes/data/reposado/html" in the example above). If you are planning to replicate and serve the actual update packages as well as the catalogs, make note of the URL needed to access the updates root directory via HTTP. This will be the LocalCatalogURLBase when configuring Reposado in the next step.
 
-4) Configure Reposado by running:
+4) Configure Reposado. `cd` into the directory containing the reposado tools you downloaded or cloned, then do:
 
-`repoutil --configure`
+`./repoutil --configure`
 
 You'll be asked three questions:
 
