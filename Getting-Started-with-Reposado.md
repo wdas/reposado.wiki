@@ -21,14 +21,14 @@ Make sure you have enough space for the replicated catalogs and updates. Make su
 
 `./repoutil --configure`
 
-You'll be asked three questions:
+  You'll be asked three questions:
 
-Path to store replicated catalogs and updates: 
-Path to store Reposado metadata: 
-Base URL for your local Software Update Service
-(Example: http://su.your.org -- leave empty if you are not replicating updates): 
-}
-Answer appropriately using your decisions in steps 2 and 3 above.
+  Path to store replicated catalogs and updates:  
+  Path to store Reposado metadata:  
+  Base URL for your local Software Update Service 
+    (Example: http://su.your.org -- leave empty if you are not replicating updates): 
+
+Answer appropriately using your decisions in steps 2 and 3 above.  
 See "reposado_preferences.txt" for more details on Reposado preferences.
 
 NOTE: if you enter the paths by dragging folders into a Terminal window from the Finder, be aware that the Finder adds an extra space to the end of pathnames. Delete this space or your results may not be what you expect. You can always run `repoutil --configure` again to check and modify the configuration if needed.
